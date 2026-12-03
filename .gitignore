@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# SecurityCheck 采集输出（含服务器配置与日志，不入库）
+*@*_*.zip
+*@*_*.zip.partial
