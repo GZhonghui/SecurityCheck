@@ -5,4 +5,4 @@
 服务器体检
 
 ## 给AI看的版本
-[](README_AI.md)
+[README_AI](README_AI.md)
